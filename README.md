@@ -1,6 +1,39 @@
+<div align="center">
+
+  <h1>Attaky Launcher</h1>
+
+  <p><b>Attaky-themed Launcher and app firmware images for the 16 MB flash.</b></p>
+
+  <p>
+    <img src="https://img.shields.io/badge/status-released-2EA043?style=flat-square" alt="Status" />
+    <img src="https://img.shields.io/badge/version-V0.1.5-2C2C2C?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/platform-ESP32--S3%20%C2%B7%2016%20MB-007ACC?style=flat-square" alt="Platform" />
+    <img src="https://img.shields.io/badge/image-merged-C0252B?style=flat-square" alt="Image" />
+  </p>
+
+  <p>
+    <a href="#latest-build"><b>Latest build</b></a> &nbsp;·&nbsp; <a href="#what-is-in-this-repo">What's in this repo</a> &nbsp;·&nbsp; <a href="https://github.com/WRLS6H05T/Attaky-Launcher-Firmware-Ports/issues">Issues</a>
+  </p>
+
+</div>
+
+---
+
+## Overview
+
 B-Morcelli themed for the Attaky.
 
 This release features a complete visual re-theme based on the original work by b_morcelli, now fully redesigned to match the Attaky theme aesthetic. Flash from the Attaky website or via esp-tool. The bin is there for personal customization.
+
+## Contents
+
+- [Overview](#overview)
+- [Latest build](#latest-build)
+- [What is in this repo](#what-is-in-this-repo)
+- [Features](#features)
+- [Removed](#removed)
+- [Next fixes](#next-fixes)
+- [Credits](#credits)
 
 ## Latest build
 
@@ -52,9 +85,13 @@ Place your choice of bin files on an SD card and install and launch to use the f
 - Smoother transitions between apps
 - Customizable UI
 
-## Thanks
+## Credits
 
 Thanks to the Attaky firmware builder and Freebuff.
 Thanks to the open source B-Morcelli launcher for a platform to build on for makers and open source projects.
 
-W1R3L3556H05T
+---
+
+<div align="center">
+  <sub><b>W1R3L3556H05T</b> &nbsp;·&nbsp; <a href="https://fwstore.attaky.com/en/">Attaky</a> &nbsp;·&nbsp; <a href="https://github.com/WRLS6H05T/Attaky-Launcher-Firmware-Ports">Repository</a> &nbsp;·&nbsp; <a href="https://github.com/WRLS6H05T/Attaky-Launcher-Firmware-Ports/issues">Issues</a></sub>
+</div>
