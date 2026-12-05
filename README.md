@@ -9,6 +9,7 @@
     <img src="https://img.shields.io/badge/version-V0.1.5-2C2C2C?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/platform-ESP32--S3%20%C2%B7%2016%20MB-007ACC?style=flat-square" alt="Platform" />
     <img src="https://img.shields.io/badge/image-merged-C0252B?style=flat-square" alt="Image" />
+    <img src="https://img.shields.io/badge/license-MIT-6E40C9?style=flat-square" alt="License" />
   </p>
 
   <p>
@@ -33,6 +34,7 @@ This release features a complete visual re-theme based on the original work by b
 - [Features](#features)
 - [Removed](#removed)
 - [Next fixes](#next-fixes)
+- [License](#license)
 - [Credits](#credits)
 
 ## Latest build
@@ -84,6 +86,10 @@ Place your choice of bin files on an SD card and install and launch to use the f
 - UI boundaries for removal of firmware
 - Smoother transitions between apps
 - Customizable UI
+
+## License
+
+MIT. The full terms are in [LICENSE](LICENSE), which carries the copyright line for this repo and for the upstream B-Morcelli Launcher base ([bmorcelli/Launcher](https://github.com/bmorcelli/Launcher), MIT).
 
 ## Credits
 
